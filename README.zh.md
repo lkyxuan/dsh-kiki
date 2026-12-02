@@ -31,8 +31,9 @@ dsh plugin --profile web add dsh-kiki
 只在你点按钮时、只在 macOS 上：
 
 1. 从 `dl.kikibao.com` 下载最新的 `Kiki-mac-<架构>.zip`（约 100MB），不通就从 [GitHub Releases](https://github.com/lkyxuan/kiki/releases) 下，按发布里的 `SHA256SUMS` 核对。跟 Kiki 自己的安装脚本是同一套步骤。
-2. 把 `Kiki.app` 放进「应用程序」（没权限就放 `~/Applications`）并打开。已经有 `Kiki.app` 时不会覆盖。
-3. 写一份 `~/kiki-data/edition.json`，说明这个 Kiki 是从 DSH 装的、这个 DSH 在哪、什么版本。Kiki 据此让新成员默认用 DSH 引擎，并且直接用这个 DSH，不再自己下载一份。只有全新的 Kiki 才写。
+2. 先解到临时文件夹，核对 `Kiki.app` 是 Kiki 的苹果开发者团队（`DX27S6R5JX`）用苹果颁发的 Developer ID 签的、签名完整；不是就什么都不装。校验和文件和安装包同一处下，挡不住换包，要靠签名。
+3. 把 `Kiki.app` 放进「应用程序」（没权限就放 `~/Applications`）并打开。已经有 `Kiki.app` 时不会覆盖。
+4. 写一份 `~/kiki-data/edition.json`，说明这个 Kiki 是从 DSH 装的、这个 DSH 在哪、什么版本。Kiki 据此让新成员默认用 DSH 引擎，并且直接用这个 DSH，不再自己下载一份。只有全新的 Kiki 才写。
 
 之后 Kiki 就是普通的 Mac App：开机自己启动、自己更新。Kiki App 本身闭源；这个插件是 MIT。
 
