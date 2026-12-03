@@ -1,6 +1,6 @@
 {
   "name": "dsh-kiki",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Kiki for DeepSeek Harness: a Kiki tab in the sidebar that installs and shows the Kiki Mac app, reports DSH sessions to Kiki as cards, and lets the model hand tasks to Kiki's agents.",
   "icon": "assets/icon.svg",
   "keywords": [

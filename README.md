@@ -31,8 +31,9 @@ Then restart `dsh web`. On a desktop client, search for `dsh-kiki` in its plugin
 Only when you press the button, and only on macOS:
 
 1. Downloads the latest `Kiki-mac-<arch>.zip` (about 100 MB) from `dl.kikibao.com`, falling back to [GitHub Releases](https://github.com/lkyxuan/kiki/releases), and checks it against the release's `SHA256SUMS`. These are the same steps as Kiki's own install script.
-2. Unpacks `Kiki.app` into `/Applications` (or `~/Applications`) and opens it. An existing `Kiki.app` is never replaced.
-3. Writes `~/kiki-data/edition.json` saying Kiki came from DSH, with the path and version of this DSH. Kiki reads it to give new members the DSH engine and to run them on this DSH instead of downloading its own copy. This note is only written for a fresh Kiki.
+2. Unpacks it to a temporary folder and checks that `Kiki.app` is signed by Kiki's Apple developer team (`DX27S6R5JX`, Apple-issued Developer ID, signature intact). If not, nothing is installed. The checksum file comes from the same place as the zip, so only the signature can catch a swapped download.
+3. Moves `Kiki.app` into `/Applications` (or `~/Applications`) and opens it. An existing `Kiki.app` is never replaced.
+4. Writes `~/kiki-data/edition.json` saying Kiki came from DSH, with the path and version of this DSH. Kiki reads it to give new members the DSH engine and to run them on this DSH instead of downloading its own copy. This note is only written for a fresh Kiki.
 
 After that Kiki is an ordinary Mac app: it starts at login and updates itself. The Kiki app is closed source; this plugin is MIT.
 
